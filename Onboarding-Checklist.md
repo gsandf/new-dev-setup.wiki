@@ -8,12 +8,12 @@ Welcome to the best damn dev team this side of the Batman Building! We're sure y
 
 Let's run through a list of things you'll want to get started on right away.
 
-1. Talk to Blake about setting up your computer. He can help you if you have any issues with these steps.
-2. We have a setup script that will install a lavish bounty of dev goodies for you. [You can find it here!](https://gsandf.github.io/new-dev-setup/)
-3. Make sure your preferred editor is installed.  Many of us use [Atom](https://atom.io/), and is good if you don't already have a preference.
-4. Talk to Derek Hollis about having an Atlassian account set up.
-5. Install [Slack](https://slack.com/) and set up an account for yourself at [gsandf.slack.com](https://gsandf.slack.com).
-6. Make sure you have any other tools you plan to use:
+- Talk to Blake about setting up your computer. He can help you if you have any issues with these steps.
+- We have a setup script that will install a lavish bounty of dev goodies for you. [You can find it here!](https://gsandf.github.io/new-dev-setup/)
+- Make sure your preferred editor is installed.  Many of us use [Atom](https://atom.io/), and is good if you don't already have a preference.
+- Talk to Derek Hollis about having an Atlassian account set up.
+- Install [Slack](https://slack.com/) and set up an account for yourself at [gsandf.slack.com](https://gsandf.slack.com).
+- Make sure you have any other tools you plan to use:
   * Chrome and Firefox should certainly be installed; they should have already been installed with the setup script.
   * If you will be doing application development, Xcode and Android Studio will likely be needed at some point.
   * [Sketch](https://www.sketchapp.com/) is used quite often by Design.  Developers use it mostly in exporting assets and getting measurements from the designs. Talk to Chad Grant about licensing.
