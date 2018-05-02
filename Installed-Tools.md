@@ -22,22 +22,24 @@
 ## Text Editors
 
 * Atom
-* Sublime Text
 
 ## Atom Plugins
 
 * [atom-beautify](https://atom.io/packages/atom-beautify) - prettify lots of stuff (basically everything but JavaScript)
-* [autocomplete-paths](https://atom.io/packages/autocomplete-paths) - autocompletes paths for you
+* [autocomplete-modules](https://atom.io/packages/autocomplete-modules) - autocompletes module paths for you
+* [better-git-blame](https://atom.io/packages/better-git-blame) - shows last author for a line
 * [docblockr](https://atom.io/packages/docblockr) - make awesome [JSDoc](http://usejsdoc.org/) comments
 * [double-tag](https://atom.io/packages/double-tag) - edit start tag, and the matching end tag will update
 * [editorconfig](https://atom.io/packages/editorconfig) - let your editor use the same settings as the rest of the project without manually needing to change anything
 * [emmet](https://atom.io/packages/emmet) - create markup quickly using abbreviations
 * [git-time-machine](https://atom.io/packages/git-time-machine) - compare the current version of a file with a historical version
-* [hyperclick](https://atom.io/packages/hyperclick) - a text-clicking UI
-* [js-hyperclick](https://atom.io/packages/js-hyperclick) - show information on click for JavaScript
+* [highlight-selected](https://atom.io/packages/highlight-selected) - double-click on a word to highlight it throughout the open file
+* [hyperclick](https://atom.io/packages/hyperclick) - a text-clicking UI; needs language plugins
+* [js-hyperclick](https://atom.io/packages/js-hyperclick) - goes to the definition of a clicked on variable
 * [language-babel](https://atom.io/packages/language-babel) - language highlighting for lots of new JavaScript stuff
 * [language-docker](https://atom.io/packages/language-docker) - language highlighting for Docker-related files
 * [language-htaccess](https://atom.io/packages/language-htaccess) - language highlighting for Apache configuration files
+* [language-ini](https://atom.io/packages/language-ini) - highlights common configuration files
 * [language-nginx](https://atom.io/packages/language-nginx) - language highlighting for Nginx configuration files
 * [language-nunjucks](https://atom.io/packages/language-nunjucks) - language highlighting for Nunjucks files
 * [language-postcss](https://atom.io/packages/language-postcss) - language highlighting for modern PostCSS
@@ -47,5 +49,6 @@
 * [pigments](https://atom.io/packages/pigments) - display colors in the file (e.g. for CSS)
 * [prettier-atom](https://atom.io/packages/prettier-atom) - [Prettier](https://github.com/prettier/prettier) support for Atom.  Prettier helps stop bikeshedding and reformats JavaScript to conform to a standard you provide.
 * [sort-lines](https://atom.io/packages/sort-lines) - alphabetizes selected lines
+* [teletype](https://atom.io/packages/teletype) - collaborate or just share code in real time
 * [title-case](https://atom.io/packages/title-case) - `⌘K ⌘T` converts selection to title case (`⌘K ⌘U` already does uppercase and `⌘K ⌘L` already does lowercase).
 * [toggle-quotes](https://atom.io/packages/toggle-quotes) - `⌘⇧'` toggles between double and single quotes.
